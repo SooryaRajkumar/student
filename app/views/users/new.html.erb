@@ -1,0 +1,19 @@
+<%= content_for :title, "Students Form" %>
+<div>
+  <h1>Students Form</h1>
+
+  <%= form_with model: @user do |f|%>
+
+    <%= f.label :name %>
+    <%= f.text_field :name %>
+
+    <%= f.label :age %>
+    <%= f.number_field :age %>
+
+    <%= f.label :date_of_birth %>
+    <%= f.date_field :date_of_birth %>
+
+    <%= f.submit "Submit" %>
+
+  <% end %>
+</div>

@@ -1,0 +1,2 @@
+class Sutdentdetail < ApplicationRecord
+end

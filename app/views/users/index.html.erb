@@ -1,0 +1,15 @@
+<div>
+  <ul>
+  <% @users.each do|user| %>
+      <li>
+        <h1><bold>NAME:</bold><%= user.name %></h1>
+        <h1><bold>AGE:</bold><%= user.age %></h1>
+        <h1><bold>DATE OF BIRTH:</bold><%=user.date_of_birth %></h1>
+        <%=link_to "edit",edit_user_path(user)  %>
+        <%=link_to "delete",  user_path(user), method: :delete  %>
+      </li>
+
+  <% end %>
+  </ul>
+</div>
+

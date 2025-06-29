@@ -1,0 +1,9 @@
+<div>
+
+  <h1><bold>NAME:</bold><%= @user.name %></h1>
+  <h1><bold>AGE:</bold><%= @user.age %></h1>
+  <h1><bold>DATE_OF_BIRTH:</bold><%= @user.date_of_birth %></h1>
+  <%=link_to "edit",edit_user_path(@user)  %>
+  <%=link_to "delete", user_path,  method: :delete , data: {confirm: "Are you sure?"} %>
+
+</div>
